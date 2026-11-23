@@ -22,11 +22,11 @@ const Footer: React.FC = () => {
                   <span className="text-white font-bold text-lg">LIDEA</span>
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold">
-                    智能决策博弈与数字经济创新
+                  <h3 className="text-xl font-bold text-white!">
+                    智能决策与算法创新
                   </h3>
                   <p className="text-gray-400 text-sm">
-                    Laboratory for Intelligent Decision-making with Emerging Algorithms
+                    Laboratory for Intelligent Decision-making and Algorithmic Innovation
                   </p>
                 </div>
               </div>
@@ -94,7 +94,7 @@ const Footer: React.FC = () => {
         <div className="border-t border-gray-800 py-6">
           <div className="flex flex-col sm:flex-row justify-between items-center space-y-2 sm:space-y-0">
             <p className="text-gray-400 text-sm">
-              © {currentYear} 智能决策博弈与数字经济创新 实验室. 保留所有权利.
+              © {currentYear} 智能决策与算法创新实验室. 保留所有权利.
             </p>
             <div className="flex space-x-6 text-sm text-gray-400">
               <Link

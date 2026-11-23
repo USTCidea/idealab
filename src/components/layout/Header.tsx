@@ -56,20 +56,20 @@ const Header: React.FC = () => {
               <div className="flex items-center">
                 <Link to="/" className="flex items-center space-x-3">
                   <div className="h-10 w-auto bg-primary-900 rounded-md flex items-center justify-center">
-                    {/* <span className="text-primary font-bold text-lg">智能决策博弈与数字经济创新</span>
+                    {/* <span className="text-primary font-bold text-lg">智能决策与算法创新</span>
                      */}
                     <img
-                      src={import.meta.env.BASE_URL + "/images/logo.png"}
-                      alt="OR Colearning Society"
+                      src={import.meta.env.BASE_URL + "images/logo-2026-11.png"}
+                      alt="智能决策与算法创新实验室"
                       className="h-12 w-auto my-auto"
                     />
                   </div>
                   {/* <div className="hidden sm:block">
                     <h1 className="text-xl font-bold text-gray-900">
-                      智能决策博弈与数字经济创新 实验室
+                      智能决策与算法创新实验室
                     </h1>
                     <span className="text-sm text-gray-600">
-                      3D Vision Laboratory
+                      Laboratory for Intelligent Decision-making and Algorithmic Innovation
                     </span>
                   </div> */}
                 </Link>
