@@ -83,6 +83,65 @@ export const readingDiscussionQuestions = [
 // 每次活动新增一条记录，保留旧记录。填写示例见 READING_GROUPS.md。
 export const readingActivities: ReadingActivity[] = [
   {
+    id: "group-2-20261206-01",
+    groupId: "group-2",
+    startsAt: "2026-12-06T18:30:00+08:00",
+    location: "待定",
+    presenters: ["段睿"],
+    paperTitle: "Inpatient Overflow Management with Proximal Policy Optimization",
+  },
+  {
+    id: "group-2-20261206-02",
+    groupId: "group-2",
+    startsAt: "2026-12-06T18:30:00+08:00",
+    location: "待定",
+    presenters: ["金柯"],
+    paperTitle: "A Clustered Overflow Configuration of Inpatient Beds in Hospitals",
+  },
+  {
+    id: "group-3-20261202-01",
+    groupId: "group-3",
+    startsAt: "2026-12-02T18:30:00+08:00",
+    location: "管科楼107",
+    presenters: ["徐光辉"],
+    paperTitle: "Inverse Optimization for Routing Problems",
+  },
+  {
+    id: "group-4-20261121-01",
+    groupId: "group-4",
+    startsAt: "2026-11-21T09:00:00+08:00",
+    location: "待定",
+    presenters: ["孙钰清"],
+    paperTitle: "Representing Random Utility Choice Models with Neural",
+  },
+  {
+    id: "group-4-20261121-02",
+    groupId: "group-4",
+    startsAt: "2026-11-21T09:00:00+08:00",
+    location: "待定",
+    presenters: ["郑永胜"],
+    paperTitle:
+      "The Click-Based MNL Model: A Framework for Modeling Click Data in Assortment Optimization",
+  },
+  {
+    id: "group-4-20261107-01",
+    groupId: "group-4",
+    startsAt: "2026-11-07T09:00:00+08:00",
+    location: "待定",
+    presenters: ["吴天阳"],
+    paperTitle:
+      "Team Leadership and Performance: Combining the Roles of Direction and Contribution",
+  },
+  {
+    id: "group-4-20261107-02",
+    groupId: "group-4",
+    startsAt: "2026-11-07T09:00:00+08:00",
+    location: "待定",
+    presenters: ["赵俊喆"],
+    paperTitle:
+      "Avoiding Fields on Fire: Information Dissemination Policies for Environmentally Safe Crop-Residue Management",
+  },
+  {
     id: "group-3-20261118-01",
     groupId: "group-3",
     startsAt: "2026-11-18T19:00:00+08:00",
