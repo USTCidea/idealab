@@ -83,6 +83,15 @@ export const readingDiscussionQuestions = [
 // 每次活动新增一条记录，保留旧记录。填写示例见 READING_GROUPS.md。
 export const readingActivities: ReadingActivity[] = [
   {
+    id: "group-1-20261211-01",
+    groupId: "group-1",
+    startsAt: "2026-12-11T14:00:00+08:00",
+    location: "待定",
+    presenters: ["刘许成"],
+    paperTitle:
+      "A characterization of simultaneous optimization, majorization, and (Bi-)submodular polyhedra",
+  },
+  {
     id: "group-2-20261206-01",
     groupId: "group-2",
     startsAt: "2026-12-06T18:30:00+08:00",
@@ -105,6 +114,14 @@ export const readingActivities: ReadingActivity[] = [
     location: "管科楼107",
     presenters: ["徐光辉"],
     paperTitle: "Inverse Optimization for Routing Problems",
+  },
+  {
+    id: "group-1-20261123-01",
+    groupId: "group-1",
+    startsAt: "2026-11-23T21:00:00+08:00",
+    location: "腾讯会议",
+    presenters: ["廖祥斌"],
+    paperTitle: "Revenue sharing at music streaming platforms",
   },
   {
     id: "group-4-20261121-01",
