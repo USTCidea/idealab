@@ -2526,6 +2526,20 @@ export const mockPublications: Publication[] = [
 // 学术讲座数据（仅包含talk类型）
 export const mockLectures: NewsItem[] = [
   {
+    id: "talk56",
+    title: "智慧交通研究经验分享",
+    category: "talk",
+    content:
+      "英文题目：Research Experience Sharing in Smart Transportation\n\n报告摘要：\n高水平资政建议是连接学术研究与政策决策的重要桥梁。本文结合撰写实践，从选题立意、问题凝练、对策设计、表达规范四个方面总结经验：选题应紧扣国家战略需求与现实痛点，突出问题导向；论证需以扎实数据和学理分析为支撑，做到观点鲜明、逻辑严密；对策建议须具体可行、操作性强，避免空泛议论；行文应简明扼要、规范严谨，符合决策参阅习惯。同时强调建立常态化调研机制、加强跨学科团队协作、注重成果转化渠道建设，以提升资政建议的针对性与采纳率，为服务国家治理现代化提供高质量智力支持。\n\n报告人简介：\n鲁渤，大连理工大学教授、智慧交通研究院执行院长，教育部长江学者特聘教授。任中国物流学会副会长、教育部物流教指委委员等职。以第一或通讯作者发表 Nature 子刊、Cell 子刊及 TRB 等论文 60 余篇，以第一完成人获教育部高校科研优秀成果二等奖、辽宁省政府哲学社会科学成果一等奖等。研究报告获党和国家主要领导批示 3 篇，被中办、国办等部门采纳 30 余篇。主持国家社科基金重大招标项目、教育部哲学社科重大攻关项目、国家自然科学基金重点项目。",
+    publishDate: "2026-12-03",
+    status: "published",
+    images: ["images/lectures/20261203-lu-bo.jpg"],
+    tags: ["学术报告", "智慧交通", "资政建议", "经验分享"],
+    talkSpeaker: "鲁渤（大连理工大学）",
+    talkTime: "2026-12-03 15:30",
+    talkLocation: "管理科研楼第一教室",
+  },
+  {
     id: "talk55",
     title: "从单智能体到多智能体大语言模型推理调度：新边界与近似算法",
     category: "talk",
@@ -3559,6 +3573,51 @@ export const mockTimeline: NewsItem[] = [
 
 // 新闻动态数据（包含多种类型）
 export const mockNews: NewsItem[] = [
+  {
+    id: "news36",
+    title: "祝贺汪勐航获批人社部博后面上项目（全校管科3项）",
+    category: "achievement",
+    content:
+      "祝贺汪勐航获批人力资源和社会保障部博士后科学基金面上资助项目，全校管理科学与工程学科共 3 项获批。",
+    publishDate: "2026-12-03",
+    status: "published",
+    featured: true,
+    tags: ["获奖", "博后项目", "项目获批"],
+    author: "实验室办公室",
+  },
+  {
+    id: "news35",
+    title: "祝贺吴子翔第一篇论文在 Operations Research 收到 Reject and Resubmit",
+    category: "achievement",
+    content:
+      "祝贺吴子翔的第一篇论文在 Operations Research 收到 Reject and Resubmit（R&R）意见，进入下一轮修改。",
+    publishDate: "2026-12-03",
+    status: "published",
+    tags: ["论文", "学术成果", "运筹学"],
+    author: "实验室办公室",
+  },
+  {
+    id: "news34",
+    title: "祝贺朱龑老师指导陆运阳论文发表 EJOR",
+    category: "achievement",
+    content:
+      "祝贺朱龑老师指导陆运阳的论文被 European Journal of Operational Research（EJOR）接收发表。",
+    publishDate: "2026-12-03",
+    status: "published",
+    tags: ["论文", "学术成果"],
+    author: "实验室办公室",
+  },
+  {
+    id: "news33",
+    title: "祝贺卢蔚乾论文发表在 NRL、IEEE-TEM",
+    category: "achievement",
+    content:
+      "祝贺卢蔚乾的论文分别被 Naval Research Logistics（NRL）和 IEEE Transactions on Engineering Management（IEEE-TEM）接收发表。",
+    publishDate: "2026-12-03",
+    status: "published",
+    tags: ["论文", "学术成果"],
+    author: "实验室办公室",
+  },
   {
     id: "news32",
     title: "祝贺实验室十位2026届毕业生顺利毕业",
