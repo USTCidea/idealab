@@ -193,7 +193,10 @@ const PublicationCard: React.FC<PublicationCardProps> = ({
             )}
             {publication.doi && (
               <a
-                href={`https://doi.org/${publication.doi}`}
+                href={`https://doi.org/${publication.doi.replace(
+                  /^https?:\/\/doi\.org\//i,
+                  ""
+                )}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center text-primary-600 hover:text-primary-700 text-sm transition-colors"
@@ -288,7 +291,10 @@ const PublicationCard: React.FC<PublicationCardProps> = ({
             )}
             {publication.doi && (
               <a
-                href={`https://doi.org/${publication.doi}`}
+                href={`https://doi.org/${publication.doi.replace(
+                  /^https?:\/\/doi\.org\//i,
+                  ""
+                )}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center text-primary-600 hover:text-primary-700 text-sm transition-colors"

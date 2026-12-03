@@ -2521,6 +2521,94 @@ export const mockPublications: Publication[] = [
     pdfUrl:
       "pubs/43_The_Economics_of_Bestsellers_Consumer_Search_Sales_Ranking_and_Social_Learning.pdf",
   },
+  {
+    id: "44",
+    title:
+      "Mitigating the “black holes”: Periodic repair and maintenance problem of shared bikes",
+    authors: ["Chengcheng Yu", "Lan Lu*", "Lindong Liu", "Qiao-Chu He"],
+    venue: "Production and Operations Management",
+    year: 2026,
+    type: "journal",
+    abstract:
+      "This article addresses a periodic repair problem for free-floating shared bikes that incorporates uncertain failure rates and covariate information. We conceptualize a physical landscape resembling black holes in cosmology to represent locations with exceptionally high failure rates, and introduce two special strategies, dedicated repair periods and preventive maintenance, to mitigate this “black hole” effect. We develop an operational data analytics (ODA) framework to generate enhanced data-integrated solutions for the periodic repair problem, improving decision quality under limited data.",
+    doi: "10.1177/10591478261451546",
+    pdfUrl:
+      "pubs/44_Mitigating_the_black_holes_Periodic_repair_and_maintenance_problem_of_shared_bikes.pdf",
+    featured: true,
+  },
+  {
+    id: "45",
+    title: "On-Time Meal Delivery Assisted by Drone Resupply",
+    authors: ["Wenqian Liu", "Lindong Liu", "Xiangtong Qi*"],
+    venue: "Naval Research Logistics",
+    year: 2026,
+    type: "journal",
+    abstract:
+      "Ensuring timely delivery is crucial with the increasing competition in online meal delivery services. We propose an operational model that incorporates the use of drones into the current rider-based delivery model, known as drone resupply, in which drones transport meals from restaurants to riders and riders then deliver them to customers. We develop models and algorithms to coordinate rider routing and drone scheduling, and reveal managerial insights to aid meal delivery platforms in making informed decisions regarding the implementation of drone resupply solutions.",
+    doi: "10.1002/nav.70061",
+    pdfUrl: "pubs/45_On_Time_Meal_Delivery_Assisted_by_Drone_Resupply.pdf",
+    featured: true,
+  },
+  {
+    id: "46",
+    title:
+      "Search Deterrence by Time-Limited Retail Channels: Information Design and Discount Strategy",
+    authors: ["Weiqian Lu", "Lindong Liu", "Xiaoshuai Fan*"],
+    venue: "IEEE Transactions on Engineering Management",
+    year: 2026,
+    type: "journal",
+    abstract:
+      "This article investigates how time-limited retail channels influence consumer search behavior and sellers' operational decisions. We model a live-streaming channel as an exploding channel (EC), a time-limited channel that simultaneously delivers product information and price discounts, and incorporate it into a classical consumer search framework with a normal channel (NC). Using a game-theoretic consumer search model, we identify a novel search deterrence mechanism whereby the EC's information design and discount structure can partially or fully suppress consumers' incentive to search in the NC.",
+    doi: "10.1109/TEM.2026.3688076",
+    pdfUrl:
+      "pubs/46_Search_Deterrence_by_Time_Limited_Retail_Channels_Information_Design_and_Discount_Strategy.pdf",
+    featured: true,
+  },
+  {
+    id: "47",
+    title:
+      "Robust battery swapping for e-bike sharing with uncertain covariates and partial outsourcing",
+    authors: ["Chengcheng Yu", "Lindong Liu*"],
+    venue: "Omega",
+    year: 2026,
+    type: "journal",
+    abstract:
+      "We consider the dynamic battery swapping problem in an e-bike sharing system, where both the swapping demands and covariates are random. We propose a distributionally robust optimization model with a scenario-wise ambiguity set to address these uncertainties and their interdependencies, introduce a vertex enumeration approach derived from convex optimization theory to identify the optimal solution, and design a column-and-constraint generation approach that converges to an optimal solution within a finite number of iterations.",
+    doi: "10.1016/j.omega.2025.103385",
+    pdfUrl:
+      "pubs/47_Robust_battery_swapping_for_e_bike_sharing_with_uncertain_covariates_and_partial_outsourcing.pdf",
+    featured: true,
+  },
+  {
+    id: "48",
+    title:
+      "Reinforcement learning for joint scheduling in robotic mobile fulfillment systems",
+    authors: ["Yunyang Lu", "Lindong Liu", "Yan Zhu*", "Chengcheng Yu"],
+    venue: "European Journal of Operational Research",
+    year: 2026,
+    type: "journal",
+    abstract:
+      "Robotic mobile fulfillment systems (RMFSs) are revolutionizing e-commerce by automating the transport of product pods to workstations, reducing labor costs and improving order fulfillment efficiency. We tackle the primary scheduling issues that arise during the order processing phase, including pod retrieval, pod repositioning, and robot assignment, model the problem as a Markov decision process to minimize the system's makespan, and propose a proximal policy optimization (PPO)-based method for the RMFS joint scheduling problem.",
+    doi: "10.1016/j.ejor.2026.07.028",
+    pdfUrl:
+      "pubs/48_Reinforcement_learning_for_joint_scheduling_in_robotic_mobile_fulfillment_systems.pdf",
+    featured: true,
+  },
+  {
+    id: "49",
+    title:
+      "Channel Structure and Consumer Search: Competition Between Store and National Brands",
+    authors: ["Weiqian Lu", "Lindong Liu", "Xiaoshuai Fan*"],
+    venue: "Naval Research Logistics",
+    year: 2026,
+    type: "journal",
+    abstract:
+      "Despite the higher profitability of store brands, retailers persistently accommodate national brands in the same category rather than excluding them from their assortments. This paper develops a consumer search model to explain this phenomenon by analyzing three selling strategies available to a retailer that simultaneously acts as a store brand owner competing with a national brand owner. Using the separate selling format as a benchmark, we examine how the wholesale selling format and agency selling format alter price competition and consumer search behavior through one-stop shopping convenience.",
+    doi: "10.1002/nav.70109",
+    pdfUrl:
+      "pubs/49_Channel_Structure_and_Consumer_Search_Competition_Between_Store_and_National_Brands.pdf",
+    featured: true,
+  },
 ];
 
 // 学术讲座数据（仅包含talk类型）
